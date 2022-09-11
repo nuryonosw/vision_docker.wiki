@@ -21,7 +21,7 @@ Look out for container ID.
 
 Commit to new IMAGE
 
-`docker commit ID IMAGENAME`
+`docker commit <container ID> IMAGENAME`
 
 **Save Docker image as file**
 
