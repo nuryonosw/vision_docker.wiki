@@ -1,5 +1,16 @@
 **Welcome to the vision_docker wiki!**
 
+**New Terminal from same container**
+
+Check the running container
+
+`sudo docker ps`
+
+Look out for container ID.
+
+`docker exec -it <container ID> bash`
+
+
 **Commit changes to container**
 
 Check the running container
