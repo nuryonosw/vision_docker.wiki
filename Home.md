@@ -1,5 +1,9 @@
 **Welcome to the vision_docker wiki!**
 
+**Grant superuser**
+
+`sudo chmod 666 /var/run/docker.sock`
+
 **New Terminal from same container**
 
 Check the running container
