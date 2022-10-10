@@ -41,3 +41,11 @@ PS: You may need to sudo all commands.
 EDIT: You should add filename (not just directory) with -o, for example:
 
 `docker save -o c:/myfile.tar centos:16`
+
+**Stop All Container**
+
+`docker kill $(docker ps -q)`
+
+**Remove All Docker Containers**
+
+`docker rm $(docker ps -a -q)`
