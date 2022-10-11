@@ -4,6 +4,10 @@
 
 `sudo chmod 666 /var/run/docker.sock`
 
+**Using GUI's with Docker**
+
+`xhost +local:docker`
+
 **New Terminal from same container**
 
 Check the running container
