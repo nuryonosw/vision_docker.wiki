@@ -53,3 +53,7 @@ EDIT: You should add filename (not just directory) with -o, for example:
 **Remove All Docker Containers**
 
 `docker rm $(docker ps -a -q)`
+
+**List All Container and size**
+
+`docker ps -a -s`
