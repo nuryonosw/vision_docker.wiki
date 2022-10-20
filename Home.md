@@ -57,3 +57,7 @@ EDIT: You should add filename (not just directory) with -o, for example:
 **List All Container and size**
 
 `docker ps -a -s`
+
+**Run Docker Image-complete version**
+
+`docker run -it --privileged --net=host --gpus all     --env="NVIDIA_DRIVER_CAPABILITIES=all"     --env="DISPLAY"     --env="QT_X11_NO_MITSHM=1"     --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" ${image_name}`
