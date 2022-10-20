@@ -1,6 +1,9 @@
 UPDATE: nvidia-dope:noetic-v1 image was pulled-----
         nvidia-dope:noetic-v1 image was deleted from host-20 Okt 2022
 
+Also docker rmi tensorflow/tensorflow:2.6.1-gpu
+
+
 ## DOPE in a Docker Container
 
 Running ROS inside of [Docker](https://www.docker.com/) is an excellent way to
