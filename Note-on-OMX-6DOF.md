@@ -28,4 +28,8 @@
 
 `roslaunch open_manipulator_6dof_control_gui open_manipulator_6dof_control_gui.launch`
 
+**Launch OMX 6DOF Controller with moveit**
+
+`roslaunch open_manipulator_6dof_controller open_manipulator_6dof_controller.launch use_moveit:=true dynamixel_usb_port:=/dev/ttyUSB0`
+
 
