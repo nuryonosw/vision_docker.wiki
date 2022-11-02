@@ -16,3 +16,16 @@
 
 
 `docker run -it --privileged -v /dev/bus/usb:/dev/bus/usb --net=host --gpus all --env="NVIDIA_DRIVER_CAPABILITIES=all" --env="DISPLAY" --env="QT_X11_NO_MITSHM=1" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" yolo_ros_noetic_conda_yolact_eruvae_omx`
+
+**RUN roscore**
+
+
+**Launch OMX 6DOF Controller**
+
+`roslaunch open_manipulator_controller open_manipulator_6dof_controller.launch dynamixel_usb_port:=/dev/ttyUSB0`
+
+**Launch OMX 6DOF GUI**
+
+`roslaunch open_manipulator_6dof_control_gui open_manipulator_6dof_control_gui.launch`
+
+
