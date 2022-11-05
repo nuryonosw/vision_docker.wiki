@@ -10,6 +10,8 @@ https://github.com/mgualti/GeomPickPlace
 
 https://github.com/Salman-H/pick-place-robot
 
+https://github.com/minwoominwoominwoo7/open_manipulator_find_object_2d
+
 https://web.fs.uni-lj.si/lampa/rosin/ROS%20Summer%20School/Day%205/collisions/
 
 https://www.theconstructsim.com/mastering-ros-robot-manipulators/
