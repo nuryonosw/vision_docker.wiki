@@ -33,6 +33,6 @@
 `roslaunch open_manipulator_6dof_controller open_manipulator_6dof_controller.launch use_moveit:=true dynamixel_usb_port:=/dev/ttyUSB0`
 
 **Update AR track**
-`git clone https://github.com/machinekoder/ar_track_alvar/tree/noetic-devel`
+`git clone https://github.com/machinekoder/ar_track_alvar.git -b noetic-devel`
 
 
