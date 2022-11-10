@@ -22,7 +22,7 @@
 
 **Launch OMX 6DOF Controller**
 
-`roslaunch open_manipulator_controller open_manipulator_6dof_controller.launch dynamixel_usb_port:=/dev/ttyUSB0`
+`roslaunch open_manipulator_6dof_controller open_manipulator_6dof_controller.launch dynamixel_usb_port:=/dev/ttyUSB0`
 
 **Launch OMX 6DOF GUI**
 
