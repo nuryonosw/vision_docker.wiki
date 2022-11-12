@@ -1,3 +1,13 @@
+**Moveit**
+
+https://github.com/DougUOW/om_moveit_examples
+
+https://github.com/MOGI-ROS/Week-11-12-Robot-arms
+
+https://github.com/tipith/ros-openmanipulator-moveit-obstacle-demo
+
+https://github.com/MinSungjae/open_manipulator_7dof_controls
+
 https://github.com/lihuang3/ur5_ROS-Gazebo
 
 https://github.com/pietrolechthaler/UR5-Pick-and-Place-Simulation
