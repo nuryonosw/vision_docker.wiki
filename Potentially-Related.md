@@ -8,6 +8,8 @@ https://github.com/tipith/ros-openmanipulator-moveit-obstacle-demo
 
 https://github.com/MinSungjae/open_manipulator_7dof_controls
 
+https://github.com/Ryusei-Tomikawa/moveit_sample
+
 **General??**
 
 https://github.com/lihuang3/ur5_ROS-Gazebo
