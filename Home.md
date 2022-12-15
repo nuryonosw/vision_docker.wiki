@@ -70,3 +70,7 @@ EDIT: You should add filename (not just directory) with -o, for example:
 **More guides**
 
 [https://christitus.com/docker-guide/](https://christitus.com/docker-guide/)
+
+[https://www.deepanseeralan.com/tech/changing-shmem-size-of-docker-container/](https://www.deepanseeralan.com/tech/changing-shmem-size-of-docker-container/)
+
+[https://bobcares.com/blog/docker-shm-size/](https://bobcares.com/blog/docker-shm-size/)
