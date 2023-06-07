@@ -71,6 +71,39 @@ EDIT: You should add filename (not just directory) with -o, for example:
 
 `docker run --name iknet -it --privileged -v /dev/bus/usb:/dev/bus/usb --net=host --gpus all --env="NVIDIA_DRIVER_CAPABILITIES=all" --env="DISPLAY" --env="QT_X11_NO_MITSHM=1" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" osrf/ros:foxy-desktop-omx`
 
+** Building Images**
+
+The way Visual Studio does it is a little bit odd.
+
+Instead of launching docker build in the folder with the Dockerfile, it launches in the parent folder and specifies the Dockerfile with the -f option.
+
+I was using the demo project (trying to create a minimal solution for another question) and struck the same situation.
+
+Setup for my demo project is
+
+\WorkerService2  ("solution" folder)
+   +- WorkerService2.sln
+   +- WorkserService2  ("project" folder)
+       +- DockerFile
+       +- WorkerService2.csproj
+       +- ... other program files
+So I would expect to go
+
+cd \Workerservice2\WorkerService2
+docker build .
+But I get your error message.
+
+Instead, go to the parent directory, with the .sln file and use the docker -f option to specify the Dockerfile to use in the subfolder:
+
+cd \Workerservice2
+docker build -f WorkerService2\Dockerfile --force-rm -t worker2/try7 .
+
+docker run -it worker2/try7    
+
+Note the final dot on the docker build command.
+
+For docker the final part of the command is the location of the files that Docker will work with. Usually this is the folder with the Dockerfile in, but that's what's different about how VS does it. In this case the dockerfile is specified with the -f. Any paths (such as with the COPY instruction in the dockerfile) are relative to the location specified. The . means "current directory", which in my example is \WorkerService2.
+
 **More guides**
 
 [https://christitus.com/docker-guide/](https://christitus.com/docker-guide/)
