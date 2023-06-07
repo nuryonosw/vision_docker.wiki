@@ -73,6 +73,10 @@ EDIT: You should add filename (not just directory) with -o, for example:
 
 **Building Images**
 
+`docker build -f docker/Dockerfile --force-rm -t graspkpnet .`
+
+
+
 The way Visual Studio does it is a little bit odd.
 
 Instead of launching docker build in the folder with the Dockerfile, it launches in the parent folder and specifies the Dockerfile with the -f option.
