@@ -71,7 +71,7 @@ EDIT: You should add filename (not just directory) with -o, for example:
 
 `docker run --name iknet -it --privileged -v /dev/bus/usb:/dev/bus/usb --net=host --gpus all --env="NVIDIA_DRIVER_CAPABILITIES=all" --env="DISPLAY" --env="QT_X11_NO_MITSHM=1" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" osrf/ros:foxy-desktop-omx`
 
-** Building Images**
+**Building Images**
 
 The way Visual Studio does it is a little bit odd.
 
@@ -82,20 +82,29 @@ I was using the demo project (trying to create a minimal solution for another qu
 Setup for my demo project is
 
 \WorkerService2  ("solution" folder)
+
    +- WorkerService2.sln
+
    +- WorkserService2  ("project" folder)
+
        +- DockerFile
+
        +- WorkerService2.csproj
+
        +- ... other program files
+
 So I would expect to go
 
 cd \Workerservice2\WorkerService2
+
 docker build .
+
 But I get your error message.
 
 Instead, go to the parent directory, with the .sln file and use the docker -f option to specify the Dockerfile to use in the subfolder:
 
 cd \Workerservice2
+
 docker build -f WorkerService2\Dockerfile --force-rm -t worker2/try7 .
 
 docker run -it worker2/try7    
