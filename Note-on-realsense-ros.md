@@ -11,13 +11,13 @@ how to
 
 [https://github.com/IntelRealSense/librealsense/blob/master/doc/distribution_linux.md#installing-the-packages](https://github.com/IntelRealSense/librealsense/blob/master/doc/distribution_linux.md#installing-the-packages)
 
-*Clone and COmpile realsense ROS*
+**Clone and Compile realsense ROS**
 
 [https://github.com/IntelRealSense/realsense-ros/tree/ros1-legacy](https://github.com/IntelRealSense/realsense-ros/tree/ros1-legacy)
 
 `git clone -b ros1-legacy https://github.com/IntelRealSense/realsense-ros.git`
 
-*Clone and Compile rgb-d launch*
+**Clone and Compile rgb-d launch**
 
 [https://github.com/ros-drivers/rgbd_launch.git](https://github.com/ros-drivers/rgbd_launch.git)
 
