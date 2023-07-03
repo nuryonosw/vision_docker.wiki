@@ -16,6 +16,25 @@ From
 Follow 
 [https://github.com/youtalk/iknet](https://github.com/youtalk/iknet)
 
+
+How to run
+
+source ~/ros2_ws/install/setup.bash
+
+source ~/ros2_ws/install/local_setup.bash
+
+
+ros2 launch open_manipulator_x_controller open_manipulator_x_controller.launch.py
+
+~/iknet# conda activate my_iknet
+
+
+python3 iknet_inference.py --x 0.1 --z 0.1
+
+
+
+
+
 source your original openmanipulator workspace before compile
 
 Activate conda env, go to IKNET directory, source IKNET OMX version
