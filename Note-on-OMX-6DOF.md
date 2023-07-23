@@ -69,4 +69,12 @@
 **Update AR track**
 `git clone https://github.com/machinekoder/ar_track_alvar.git -b noetic-devel`
 
+**TELEOP JOYSTICK**
+
+`export ROS_NAMESPACE=/open_manipulator_6dof`
+
+`roslaunch teleop_twist_joy teleop.launch`
+
+`roslaunch open_manipulator_6dof_teleop open_manipulator_6dof_teleop_joystick.launch`
+
 
