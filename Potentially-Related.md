@@ -1,5 +1,7 @@
 https://github.com/GeorgeDu/vision-based-robotic-grasping
 
+https://software-dl.ti.com/jacinto7/esd/robotics-sdk/08_02_00/docs/index.html
+
 **Moveit**
 
 https://github.com/DougUOW/om_moveit_examples
