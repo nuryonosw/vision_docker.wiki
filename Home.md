@@ -124,3 +124,7 @@ For docker the final part of the command is the location of the files that Docke
 [https://www.deepanseeralan.com/tech/changing-shmem-size-of-docker-container/](https://www.deepanseeralan.com/tech/changing-shmem-size-of-docker-container/)
 
 [https://bobcares.com/blog/docker-shm-size/](https://bobcares.com/blog/docker-shm-size/)
+
+**Copy File from Host**
+
+`docker cp cam_sixmika_ws.tar.xz jg2mikata:home/Documents`
