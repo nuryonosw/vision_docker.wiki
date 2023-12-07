@@ -16,3 +16,17 @@ After installing, initialize your newly-installed Miniconda. The following comma
 `~/miniconda3/bin/conda init bash`
 
 `~/miniconda3/bin/conda init zsh`
+
+**Follow Yolact ROS guide**
+
+`conda create -n yolact python=3.6`
+
+`conda install pytorch==1.10.1 torchvision==0.11.2 torchaudio==0.10.1 cudatoolkit=11.2 -c pytorch -c conda-forge`
+
+
+run this on terminal
+
+`pip install torchvision==0.5.0`
+
+`pip install cython`
+`pip install opencv-python pillow pycocotools matplotlib`
