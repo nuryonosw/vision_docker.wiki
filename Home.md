@@ -66,10 +66,17 @@ EDIT: You should add filename (not just directory) with -o, for example:
 
 `docker run -it --privileged -v /dev/bus/usb:/dev/bus/usb --net=host --gpus all --env="NVIDIA_DRIVER_CAPABILITIES=all" --env="DISPLAY" --env="QT_X11_NO_MITSHM=1" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" yolo_ros_noetic_conda_yolact_eruvae_omx`
 
-**Set Container Name **
+****Set Container Name ****
+
 `docker run --name foo foo:latest`
 
 `docker run --name iknet -it --privileged -v /dev/bus/usb:/dev/bus/usb --net=host --gpus all --env="NVIDIA_DRIVER_CAPABILITIES=all" --env="DISPLAY" --env="QT_X11_NO_MITSHM=1" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" osrf/ros:foxy-desktop-omx`
+
+** **Mount host directory****
+
+`docker run --name jt_train -it --privileged -v /dev/bus/usb:/dev/bus/usb -v ~/grasping_dataset/archive:/home --net=host --gpus all --env="NVIDIA_DRIVER_CAPABILITIES=all" --env="DISPLAY" --env="QT_X11_NO_MITSHM=1" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" jt_ggcnn_mikata_041233`
+
+
 
 **Building Images**
 
