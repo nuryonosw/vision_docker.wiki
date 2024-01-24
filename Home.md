@@ -132,3 +132,7 @@ For docker the final part of the command is the location of the files that Docke
 `docker cp cam_sixmika_ws.tar.xz jg2mikata:home/Documents`
 
 https://www.hackster.io/shahizat/lidar-integration-with-ros-noetic-on-the-nvidia-jetson-sbcs-d1ee37
+
+**Note on docker libcuda problem**
+
+[https://ubuntu.pkgs.org/20.04/ubuntu-multiverse-amd64/libcudart10.1_10.1.243-3_amd64.deb.html](https://ubuntu.pkgs.org/20.04/ubuntu-multiverse-amd64/libcudart10.1_10.1.243-3_amd64.deb.html)
