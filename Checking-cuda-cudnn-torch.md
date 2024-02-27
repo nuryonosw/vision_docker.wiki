@@ -34,3 +34,52 @@ Get cudnn version in pytorch
 
 `print(torch.backends.cudnn.enabled)`
 `
+
+Another method
+
+On Ubuntu Cuda V8:
+
+`$ cat /usr/local/cuda/version.txt`
+  
+You can also get some insights into which CUDA versions are installed with:
+
+`$ ls -l /usr/local | grep cuda`
+
+
+which will give you something like this:
+
+`lrwxrwxrwx  1 root root    9 Mar  5  2020 cuda -> cuda-10.2`
+
+`drwxr-xr-x 16 root root 4096 Mar  5  2020 cuda-10.2`
+
+`drwxr-xr-x 16 root root 4096 Mar  5  2020 cuda-8.0.61`
+
+Given a sane PATH, the version cuda points to should be the active one (10.2 in this case).
+
+NOTE: This only works if you are willing to assume CUDA is installed under /usr/local/cuda (which is true for the independent installer with the default location, but not true e.g. for distributions with CUDA integrated as a package). 
+
+
+For CUDA version:
+
+`nvcc --version`
+
+Or use,
+
+`nvidia-smi`
+
+For cuDNN version:
+
+For Linux:
+
+Use following to find path for cuDNN:
+
+`$ whereis cuda`
+`cuda: /usr/local/cuda`
+
+Then use this to get version from header file,
+
+`$ cat /usr/local/cuda/include/cudnn.h | grep CUDNN_MAJOR -A 2`
+
+
+
+
