@@ -1,3 +1,47 @@
+nsw@nsw-focal2:~$ nvidia-smi
+Tue Feb 27 11:01:16 2024       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 550.54.14              Driver Version: 550.54.14      CUDA Version: 12.4     |
+|-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GeForce RTX 3080 Ti     Off |   00000000:01:00.0  On |                  N/A |
+|  0%   56C    P8             43W /  350W |     231MiB /  12288MiB |      7%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+                                                                                         
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI        PID   Type   Process name                              GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|    0   N/A  N/A      1329      G   /usr/lib/xorg/Xorg                            114MiB |
+|    0   N/A  N/A      1567      G   /usr/bin/gnome-shell                           54MiB |
+|    0   N/A  N/A     14128      G   ...sion,SpareRendererForSitePerProcess         30MiB |
+|    0   N/A  N/A     59156      G   /opt/teamviewer/tv_bin/TeamViewer              12MiB |
++-----------------------------------------------------------------------------------------+
+nsw@nsw-focal2:~$ nvcc --version
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2019 NVIDIA Corporation
+Built on Sun_Jul_28_19:07:16_PDT_2019
+Cuda compilation tools, release 10.1, V10.1.243
+
+On the Host
+
+![image](https://github.com/nuryonosw/vision_docker/assets/44266017/16bbc5be-3c37-4e40-a45a-ece302b47817)
+
+
+
+![image](https://github.com/nuryonosw/vision_docker/assets/44266017/387ab09e-3019-4dbf-aeb9-0944d9f3bd11)
+
+
+On the container
+
+![image](https://github.com/nuryonosw/vision_docker/assets/44266017/bfacf510-4d9c-4c4f-bac3-ec089d2e0ca9)
+
+
 
 root@nsw-focal2:/catkin_ros# python3
 Python 3.8.10 (default, May 26 2023, 14:05:08) 
