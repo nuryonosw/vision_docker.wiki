@@ -36,6 +36,9 @@ Goto [https://docs.nvidia.com/deeplearning/cudnn/archives/index.html](https://do
 Ensure the compatibilty Matrix [https://docs.nvidia.com/deeplearning/cudnn/archives/cudnn-841/support-matrix/index.html](https://docs.nvidia.com/deeplearning/cudnn/archives/cudnn-841/support-matrix/index.html)
 
 
+E: Version ‘8.3.1.22-1+cuda10.2’ for ‘libcudnn8’ was not found show up
+
+`sudo apt-get install libcudnn8`
 
 For suitbale pytorch version go to [https://pytorch.org/get-started/previous-versions/](https://pytorch.org/get-started/previous-versions/)
 
