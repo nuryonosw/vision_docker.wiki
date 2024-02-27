@@ -40,7 +40,12 @@ E: Version ‘8.3.1.22-1+cuda10.2’ for ‘libcudnn8’ was not found show up
 
 `sudo apt-get install libcudnn8`
 
-For suitbale pytorch version go to [https://pytorch.org/get-started/previous-versions/](https://pytorch.org/get-started/previous-versions/)
+or
+
+![cudnn install error](https://github.com/nuryonosw/vision_docker/assets/44266017/7bb0a41a-75d2-4dd3-89f5-94d3ecb99ca3)
+
+
+For suitable Pytorch version go to [https://pytorch.org/get-started/previous-versions/](https://pytorch.org/get-started/previous-versions/)
 
 as for Pytorch 1.10.0 for CUDA 11.1 can be found in [https://pytorch.org/get-started/previous-versions/#linux-and-windows-25](https://pytorch.org/get-started/previous-versions/#linux-and-windows-25)
 
