@@ -82,4 +82,4 @@ Then use this to get version from header file,
 
 
 
-
+[How to get the CUDA version?](https://stackoverflow.com/questions/9727688/how-to-get-the-cuda-version)
