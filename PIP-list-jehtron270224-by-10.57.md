@@ -1,3 +1,21 @@
+
+root@nsw-focal2:/catkin_ros# python3
+Python 3.8.10 (default, May 26 2023, 14:05:08) 
+[GCC 9.4.0] on linux
+Type "help", "copyright", "credits" or "license" for more information.
+>>> import torch
+>>> print(torch.cuda.is_available())
+True
+>>> 
+>>> print(torch.version.cuda)
+11.1
+>>> print(torch.backends.cudnn.version())
+8005
+>>> 
+
+
+
+
 root@nsw-focal2:/catkin_ros# pip list
 Package                       Version             
 ----------------------------- --------------------
