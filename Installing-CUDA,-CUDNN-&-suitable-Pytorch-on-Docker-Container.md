@@ -35,6 +35,9 @@ Goto [https://docs.nvidia.com/deeplearning/cudnn/archives/index.html](https://do
 
 Ensure the compatibilty Matrix [https://docs.nvidia.com/deeplearning/cudnn/archives/cudnn-841/support-matrix/index.html](https://docs.nvidia.com/deeplearning/cudnn/archives/cudnn-841/support-matrix/index.html)
 
+Follow [https://docs.nvidia.com/deeplearning/cudnn/archives/cudnn-841/install-guide/index.html](https://docs.nvidia.com/deeplearning/cudnn/archives/cudnn-841/install-guide/index.html)
+
+but if
 
 E: Version ‘8.3.1.22-1+cuda10.2’ for ‘libcudnn8’ was not found show up
 
