@@ -106,19 +106,19 @@ Setup for my demo project is
 
 So I would expect to go
 
-cd \Workerservice2\WorkerService2
+`cd \Workerservice2\WorkerService2`
 
-docker build .
+`docker build .`
 
 But I get your error message.
 
 Instead, go to the parent directory, with the .sln file and use the docker -f option to specify the Dockerfile to use in the subfolder:
 
-cd \Workerservice2
+`cd \Workerservice2`
 
-docker build -f WorkerService2\Dockerfile --force-rm -t worker2/try7 .
+`docker build -f WorkerService2\Dockerfile --force-rm -t worker2/try7 .`
 
-docker run -it worker2/try7    
+`docker run -it worker2/try7`    
 
 Note the final dot on the docker build command.
 
