@@ -7,7 +7,9 @@ Start by running **jtact_gg_230124** (a163f4994bdb) to run the GGCNN
 
 Open up 5 (five terminals) using this command
 
-`xhost +local:docker`
+```bash
+xhost +local:docker
+```
 
 `docker exec -it container_name bash`
 
