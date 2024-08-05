@@ -63,7 +63,7 @@ rosrun om_moveit_examples wpick_ggcnn.py
 ### Second Docker Container
 
 
-Run another container from **yolo_ros_noetic_conda_yolact_eruvae_omx_201122** (2b2450c960ef)
+Run another container from **yolo_ros_noetic_conda_yolact_eruvae_omx_201122** (2b2450c960ef), it was named **pickplace**
 
 Open two terminal, on the **first terminal**
 
@@ -77,7 +77,9 @@ Open two terminal, on the **first terminal**
 
 `conda activate yolact`
 
-`roslaunch yolact_ros d435_yolact_ros.launch`
+```bash
+roslaunch yolact_ros d435_yolact_ros.launch
+```
 
 On the **second terminal** 
 
