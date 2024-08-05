@@ -17,7 +17,9 @@ On the **first terminal** run (ensure the u2d2, realsense connected to USB port 
 
 `source devel/setup.bash`
 
-`roslaunch open_manipulator_controllers cam_tj.launch sim:=false`
+```bash
+roslaunch open_manipulator_controllers cam_tj.launch sim:=false
+```
 
 Go to the **second terminal**. run
 
