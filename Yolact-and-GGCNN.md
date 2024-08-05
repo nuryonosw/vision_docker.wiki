@@ -27,8 +27,9 @@ Go to the **second terminal**. run
 
 `source devel/setup.bash`
 
-`roslaunch mvp_grasping wrist_realsense.launch`
-
+```bash
+roslaunch mvp_grasping wrist_realsense.launch
+```
 
 On the **third terminal**
 
@@ -36,7 +37,9 @@ On the **third terminal**
 
 `source devel/setup.bash`
 
-`rosrun ggrasp ggrasp_predict_rt.py `
+```bash
+rosrun ggrasp ggrasp_predict_rt.py 
+```
 
 
 On the **fourth terminal**
@@ -53,7 +56,9 @@ On the **fifth terminal**
 
 `source devel/setup.bash`
 
-`rosrun om_moveit_examples wpick_ggcnn.py`
+```bash
+rosrun om_moveit_examples wpick_ggcnn.py
+```
 
 ### Second Docker Container
 
