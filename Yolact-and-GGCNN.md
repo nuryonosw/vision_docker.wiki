@@ -11,13 +11,17 @@ Open up 5 (five terminals) using this command
 xhost +local:docker
 ```
 
-`docker exec -it container_name bash`
+```bash
+docker exec -it container_name bash
+```
 
 On the **first terminal** run (ensure the u2d2, realsense connected to USB port and dynamixel power is apllied)
 
 `cd d435_sixmika_ws`
 
-`source devel/setup.bash`
+```bash
+source devel/setup.bash
+```
 
 ```bash
 roslaunch open_manipulator_controllers cam_tj.launch sim:=false
