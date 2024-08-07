@@ -94,4 +94,16 @@ On the **second terminal**
 `rqt`
 
 
+### Note
+It is worth to remember that the gripping action based on
 
+`target_pose=tfh.convert_pose(gp,'camera_depth_optical_frame','world')` in the script
+
+whereas camera_depth_optical_frame was defined using statif tf from this launch
+
+`<include file="$(find open_manipulator_ar_markers)/launch/rs_omx_ar_pose.launch"/>`
+
+which initiates
+
+` <node pkg="tf" type="static_transform_publisher" name="camera_frame_to_realsense_frame"
+      args="0.036 -0.0115 0.07 0 0 0 link7 camera_link 10" />`
