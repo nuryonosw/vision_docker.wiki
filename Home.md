@@ -50,11 +50,11 @@ EDIT: You should add filename (not just directory) with -o, for example:
 
 **Stop All Container**
 
-`docker kill $(docker ps -q)`
+`docker kill $(docker ps -q)`????
 
 **Remove All Docker Containers**
 
-`docker rm $(docker ps -a -q)`
+`docker rm $(docker ps -a -q)`????
 
 **List All Container and size**
 
