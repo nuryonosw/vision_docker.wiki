@@ -6,7 +6,9 @@
 
 **Using GUI's with Docker**
 
-`xhost +local:docker`
+```bash
+xhost +local:docker
+```
 
 **New Terminal from same container**
 
