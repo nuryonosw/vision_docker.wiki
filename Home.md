@@ -74,6 +74,11 @@ EDIT: You should add filename (not just directory) with -o, for example:
 
 `docker run --name iknet -it --privileged -v /dev/bus/usb:/dev/bus/usb --net=host --gpus all --env="NVIDIA_DRIVER_CAPABILITIES=all" --env="DISPLAY" --env="QT_X11_NO_MITSHM=1" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" osrf/ros:foxy-desktop-omx`
 
+
+**SHM Size**
+
+```docker run --name zact_ud -it --shm-size=512m --privileged -v /dev/bus/usb:/dev/bus/usb --net=host --gpus all --env="NVIDIA_DRIVER_CAPABILITIES=all" --env="DISPLAY" --env="QT_X11_NO_MITSHM=1" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" 120824_zact```
+
 ** **Mount host directory****
 
 `docker run --name jt_train -it --privileged -v /dev/bus/usb:/dev/bus/usb -v ~/grasping_dataset/archive:/home --net=host --gpus all --env="NVIDIA_DRIVER_CAPABILITIES=all" --env="DISPLAY" --env="QT_X11_NO_MITSHM=1" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" jt_ggcnn_mikata_041233`
