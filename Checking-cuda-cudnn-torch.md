@@ -12,6 +12,9 @@ Check CUDA availability in PyTorch
 
 `print(torch.cuda.is_available())`
 
+Check pytorch version
+```torch.__version__```
+
 Check CUDA version in PyTorch
   
 `print(torch.version.cuda)`
