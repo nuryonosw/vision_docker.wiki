@@ -2,6 +2,8 @@ Another head up to check
 
 [How to resolve Torch not compiled with CUDA enabled](https://www.educative.io/answers/how-to-resolve-torch-not-compiled-with-cuda-enabled)
 
+[How to check pytorch version](https://phoenixnap.com/kb/check-pytorch-version)
+
 Activate python3
 
 `python3`
