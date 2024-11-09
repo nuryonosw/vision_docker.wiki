@@ -150,3 +150,9 @@ https://www.hackster.io/shahizat/lidar-integration-with-ros-noetic-on-the-nvidia
 **Note on docker libcuda problem**
 
 [https://ubuntu.pkgs.org/20.04/ubuntu-multiverse-amd64/libcudart10.1_10.1.243-3_amd64.deb.html](https://ubuntu.pkgs.org/20.04/ubuntu-multiverse-amd64/libcudart10.1_10.1.243-3_amd64.deb.html)
+
+
+### Exiting container
+```bash
+docker run --name yolov7ros -it --shm-size=512m --privileged -v /dev/bus/usb:/dev/bus/usb --net=host --gpus all --env="NVIDIA_DRIVER_CAPABILITIES=all" --env="DISPLAY" --env="QT_X11_NO_MITSHM=1" --volume="/tmp/.X11-unix:/tmp/.X11-unix:rw" yolov7_ros tail -f /dev/null
+```
