@@ -4,6 +4,12 @@
 ```bash
 xhost +local:docker
 ```
+```bash
+cd ~/catkin_ws/
+source devel/setup.bash
+```
+
+
 
 ```bash
 roslaunch ultralytics_ros tracker.launch debug:=true
