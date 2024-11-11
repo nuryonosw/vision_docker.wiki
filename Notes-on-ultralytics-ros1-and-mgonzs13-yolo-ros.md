@@ -1,9 +1,15 @@
-# ultralytics ros1 
+# ultralytics ros1 -- ultra_ros1
 
 
 ```bash
 xhost +local:docker
 ```
+
+```bash
+roslaunch ultralytics_ros tracker.launch debug:=true
+```
+
+
 
 
 # mgzon yolo ros2 ---test_yolo_ros2
