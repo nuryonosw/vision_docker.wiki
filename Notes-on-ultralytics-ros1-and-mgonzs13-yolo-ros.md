@@ -24,3 +24,4 @@ ros2 launch yolo_bringup yolov8.launch.py model:=yolov8m-seg.pt input_image_topi
 ```bash
 ros2 run rviz2 rviz2
 ```
+
