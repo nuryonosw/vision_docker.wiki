@@ -20,21 +20,21 @@ Note: this tutorial also works when you put all Python files in the same package
 
 ### Table of Contents
 
-[Setup a package with a Python module](https://roboticsbackend.com/ros-import-python-module-from-another-package/#Setup_a_package_with_a_Python_module)
+1. [Setup a package with a Python module](https://roboticsbackend.com/ros-import-python-module-from-another-package/#Setup_a_package_with_a_Python_module)
 
-[Write your Python module](https://roboticsbackend.com/ros-import-python-module-from-another-package/#Write_your_Python_module)
+2. [Write your Python module](https://roboticsbackend.com/ros-import-python-module-from-another-package/#Write_your_Python_module)
 
-[Install the Python module in your ROS environment](https://roboticsbackend.com/ros-import-python-module-from-another-package/#Install_the_Python_module_in_your_ROS_environment)
+3. [Install the Python module in your ROS environment](https://roboticsbackend.com/ros-import-python-module-from-another-package/#Install_the_Python_module_in_your_ROS_environment)
 
-[setup.py](https://roboticsbackend.com/ros-import-python-module-from-another-package/#setuppy)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* [setup.py](https://roboticsbackend.com/ros-import-python-module-from-another-package/#setuppy)
 
-[CMakeLists.txt](https://roboticsbackend.com/ros-import-python-module-from-another-package/#CMakeListstxt)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* [CMakeLists.txt](https://roboticsbackend.com/ros-import-python-module-from-another-package/#CMakeListstxt)
 
-[package.xml](https://roboticsbackend.com/ros-import-python-module-from-another-package/#packagexml)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* [package.xml](https://roboticsbackend.com/ros-import-python-module-from-another-package/#packagexml)
 
-[Install the Python module](https://roboticsbackend.com/ros-import-python-module-from-another-package/#Install_the_Python_module)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;* [Install the Python module](https://roboticsbackend.com/ros-import-python-module-from-another-package/#Install_the_Python_module)
 
-[Use your module in another ROS package](https://roboticsbackend.com/ros-import-python-module-from-another-package/#Use_your_module_in_another_ROS_package)
+4. [Use your module in another ROS package](https://roboticsbackend.com/ros-import-python-module-from-another-package/#Use_your_module_in_another_ROS_package)
 
 ## Setup a package with a Python module
 Let’s first see how to organize your package’s internal structure. Here I’ll start a package from scratch so you get every details to make it work. For the ROS package I’ll use the name my_robot_common, which can be a good name for common tools required by several other packages.
